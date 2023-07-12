@@ -1,0 +1,10 @@
+#------------------------------------------------------------
+# icons directory
+#------------------------------------------------------------
+
+<Directory  /usr/share/httpd/icons>
+    Options None
+    AllowOverride None
+    Require all granted
+</Directory>
+

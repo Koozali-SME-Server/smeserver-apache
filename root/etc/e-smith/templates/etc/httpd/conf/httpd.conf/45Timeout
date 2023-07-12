@@ -1,0 +1,4 @@
+# Timeout: The number of seconds before receives and sends time out
+
+Timeout 300
+

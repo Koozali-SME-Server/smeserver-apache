@@ -1,0 +1,4 @@
+# IndexIgnore is a set of filenames which directory indexing should ignore
+# Format: IndexIgnore name1 name2...
+
+IndexIgnore .??* *~ *# HEADER* README* RCS CVS *,v *,t

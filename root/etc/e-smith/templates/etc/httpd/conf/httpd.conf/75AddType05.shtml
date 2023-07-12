@@ -1,0 +1,2 @@
+# To use server-parsed HTML files
+AddType text/html .shtml

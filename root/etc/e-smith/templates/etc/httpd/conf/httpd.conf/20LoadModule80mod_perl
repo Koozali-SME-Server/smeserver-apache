@@ -1,0 +1,7 @@
+{
+    my $status = $modPerl{status}; 
+
+    return "# modPerl disabled" unless ($status and $status eq "enabled");
+    
+    return "LoadModule perl_module	modules/mod_perl.so";
+}

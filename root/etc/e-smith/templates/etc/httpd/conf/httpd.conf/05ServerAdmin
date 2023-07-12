@@ -1,0 +1,5 @@
+# ServerAdmin: Your address, where problems with the server should be
+# e-mailed.
+
+ServerAdmin admin@{ $DomainName }
+

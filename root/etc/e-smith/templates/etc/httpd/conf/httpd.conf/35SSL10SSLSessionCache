@@ -1,0 +1,9 @@
+{
+#   Inter-Process Session Cache:
+#   Configure the SSL Session Cache: either `none'
+#   or `dbm:/path/to/file' for the mechanism to use
+#SSLSessionCache        none
+#SSLSessionCache        shm:logs/ssl_scache(512000)
+#SSLSessionCache        dbm:logs/ssl_scache
+}
+SSLSessionCache         dbm:state/ssl_scache

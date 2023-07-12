@@ -1,0 +1,5 @@
+{
+  $httpPort = ${'httpd-e-smith'}{TCPPort} || 80;
+  $httpsPort = $modSSL{TCCPort} || 443;
+  "";
+}

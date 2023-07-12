@@ -1,0 +1,5 @@
+# DirectoryIndex: Name of the file or files to use as a pre-written HTML
+# directory index.  Separate multiple entries with spaces.
+
+DirectoryIndex index.htm index.html index.shtml index.cgi
+

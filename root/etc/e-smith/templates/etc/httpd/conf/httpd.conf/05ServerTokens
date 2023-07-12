@@ -1,0 +1,2 @@
+ServerTokens { ${'httpd-e-smith'}{ServerTokens} || 'ProductOnly'; }
+

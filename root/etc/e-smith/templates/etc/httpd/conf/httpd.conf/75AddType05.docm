@@ -1,0 +1,3 @@
+# Microsoft Office Word 2007 macro-enabled document
+AddType application/vnd.ms-word.document.macroEnabled.12 .docm 
+

@@ -1,0 +1,2 @@
+# Microsoft Office Excel 2007 add-in
+AddType application/vnd.ms-excel.addin.macroEnabled.12 .xlam

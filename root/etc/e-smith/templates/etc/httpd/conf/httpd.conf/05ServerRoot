@@ -1,0 +1,8 @@
+# ServerRoot: The directory the server's config, error, and log files
+# are kept in.
+# NOTE!  If you intend to place this on a NFS (or otherwise network)
+# mounted filesystem then please read the LockFile documentation,
+# you will save yourself a lot of trouble.
+
+ServerRoot /etc/httpd
+

@@ -1,0 +1,10 @@
+{
+#
+#   MIME-type for downloading CRLs
+#
+    my $status = $modSSL{status} || 'disabled';
+    if ( $status eq "enabled" )
+    {
+	$OUT = "AddType application/x-pkcs7-crl    .crl\n";
+    }
+}

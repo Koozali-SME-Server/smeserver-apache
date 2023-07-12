@@ -1,0 +1,23 @@
+{
+    $OUT .= load_modules(qw(
+		proxy
+		proxy_http
+		alias
+		rewrite
+                authn_core
+                authz_core
+		authz_host
+		authz_user
+                authn_file
+                authn_anon
+                auth_digest
+                auth_basic
+                authz_groupfile
+		authnz_ldap
+		ldap
+		proxy_wstunnel
+                mpm_prefork
+                socache_dbm
+                unixd
+	    ));
+}

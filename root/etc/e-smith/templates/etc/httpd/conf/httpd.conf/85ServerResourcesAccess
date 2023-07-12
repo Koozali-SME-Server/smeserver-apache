@@ -1,0 +1,6 @@
+# Server resources access configuration
+
+<Directory /home/e-smith/files/server-resources>
+    Options +Indexes
+    Require ip { "$localAccess $externalSSLAccess"; }
+</Directory>

@@ -1,0 +1,10 @@
+{
+#
+#   MIME-type for downloading Certificates
+#
+    my $status = $modSSL{status} || 'disabled';
+    if ( $status eq "enabled" )
+    {
+	$OUT .= "AddType application/x-x509-ca-cert .crt\n";
+    }
+}

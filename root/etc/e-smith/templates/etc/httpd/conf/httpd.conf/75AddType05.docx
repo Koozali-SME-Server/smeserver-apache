@@ -1,0 +1,2 @@
+# Microsoft Office Word 2007 document
+AddType application/vnd.openxmlformats-officedocument.wordprocessingml.document .docx

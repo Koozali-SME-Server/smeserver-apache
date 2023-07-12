@@ -1,0 +1,2 @@
+# Microsoft Office PowerPoint 2007 slide
+AddType application/vnd.openxmlformats-officedocument.presentationml.slide .sldx

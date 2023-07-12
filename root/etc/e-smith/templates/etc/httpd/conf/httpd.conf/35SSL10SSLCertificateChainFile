@@ -1,0 +1,6 @@
+{
+    my $chain_file = $modSSL{CertificateChainFile}
+	or return "# modSSL{CertificateChainFile} not set";
+    return "# modSSL{CertificateChainFile} does not exist" unless -e $chain_file;
+    $OUT = "SSLCertificateChainFile $chain_file";
+}

@@ -1,0 +1,5 @@
+# TypesConfig describes where the mime.types file (or equivalent) is
+# to be found.
+
+TypesConfig /etc/mime.types
+

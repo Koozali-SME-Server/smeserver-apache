@@ -1,0 +1,2 @@
+# Fix up default type for .exe files.
+AddType application/octet-stream .exe

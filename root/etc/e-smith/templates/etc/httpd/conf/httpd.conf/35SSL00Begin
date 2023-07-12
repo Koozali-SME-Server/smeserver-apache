@@ -1,0 +1,8 @@
+##########################################################
+##  SSL Global Context Configuration
+##
+##  All SSL configuration in this context applies both to
+##  the main server and all SSL-enabled virtual hosts
+##	(unless overridden by virtual hosts)
+##
+<IfModule mod_ssl.c>

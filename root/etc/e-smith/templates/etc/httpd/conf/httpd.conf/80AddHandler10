@@ -1,0 +1,3 @@
+# If you wish to use server-parsed imagemap files, use
+AddHandler imap-file map
+

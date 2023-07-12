@@ -1,0 +1,14 @@
+{
+    my $defaultcrt = "/home/e-smith/ssl.crt/${SystemName}.${DomainName}.crt";
+    my $defaultkey = "/home/e-smith/ssl.key/${SystemName}.${DomainName}.key";
+    my $crt = $modSSL{'crt'} || $defaultcrt;
+    $crt = $defaultcrt unless -e $crt;
+    my $key = $modSSL{'key'} || $defaultkey;
+    $key = $defaultkey unless -e $key;
+	
+    $OUT .= <<SSL_END;
+SSLCertificateFile $crt
+SSLCertificateKeyFile $key
+SSL_END
+
+}

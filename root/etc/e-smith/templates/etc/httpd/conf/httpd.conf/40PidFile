@@ -1,0 +1,3 @@
+# PidFile: The file the server should log its pid to
+PidFile /var/run/httpd.pid
+
