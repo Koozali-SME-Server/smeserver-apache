@@ -1,10 +1,10 @@
 # $Id: e-smith-apache.spec,v 1.27 2022/10/07 09:04:44 terryfage Exp $
 
-Summary: e-smith server and gateway - apache module
-%define name e-smith-apache
+Summary: smeserver server and gateway - apache module
+%define name smeserver-apache
 Name: %{name}
 %define version 2.6.0
-%define release 24
+%define release 25
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -31,8 +31,9 @@ Conflicts: e-smith-manager < 2.8.0-36
 AutoReqProv: no
 BuildRequires: e-smith-devtools >= 1.11.0-12
 
+Provides: e-smith-apache
 %description
-e-smith server and gateway software - apache module.
+smeserver server and gateway software - apache module.
 
 %prep
 %setup
@@ -69,6 +70,9 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-25.sme
+- Rename to smeserver-apache [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-24.sme
 - Roll up patches and move to git repo [SME: 12338]
 
