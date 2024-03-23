@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - apache module
 %define name smeserver-apache
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -13,9 +13,9 @@ Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base >= 4.15.1
-Requires: e-smith-lib >= 1.15.1-19
-Requires: e-smith-daemontools >= 1.7.1-01
+Requires: smeserver-base >= 4.15.1
+Requires: smeserver-lib >= 1.15.1-19
+Requires: smeserver-daemontools >= 1.7.1-01
 Requires: mod_ssl
 Requires: mod_authnz_external
 Obsoletes: distcache <= 1.4.5
@@ -29,7 +29,7 @@ Conflicts: smeserver-php < 3.0.0-43
 Conflicts: e-smith-proxy < 5.6.0-11
 Conflicts: e-smith-manager < 2.8.0-36
 AutoReqProv: no
-BuildRequires: e-smith-devtools >= 1.11.0-12
+BuildRequires: smeserver-devtools >= 1.11.0-12
 
 Provides: e-smith-apache
 %description
@@ -70,6 +70,9 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
