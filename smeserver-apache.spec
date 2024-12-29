@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - apache module
 %define name smeserver-apache
 Name: %{name}
 %define version 11.0.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -18,6 +18,7 @@ Requires: smeserver-lib >= 1.15.1-19
 Requires: smeserver-daemontools >= 1.7.1-01
 Requires: mod_ssl
 Requires: mod_authnz_external
+Requires: perl-DateTime
 Obsoletes: distcache <= 1.4.5
 Obsoletes: mod_auth_external
 Obsoletes: e-smith-proxypass
@@ -51,6 +52,9 @@ rm -rf $RPM_BUILD_ROOT
     --dir /var/service/httpd-e-smith 'attr(01755,root,root)' \
     --file /var/service/httpd-e-smith/down 'attr(0644,root,root)' \
     --file /var/service/httpd-e-smith/run 'attr(0755,root,root)' \
+    --ignoredir /var/www/html/ --ignoredir /var/www/ \
+    --dir /var/www/html/.well-known 'attr(0701,root,root)' \
+    --dir /var/www/html/.well-known/acme-challenge 'attr(0755,root,root)' \
     > e-smith-%{version}-filelist
 
 echo "%doc COPYING"          >> e-smith-%{version}-filelist
@@ -70,6 +74,15 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Fri Dec 27 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-8.sme
+- add X-Content-Type-Options nosniff [SME: 12835]
+- add Strict Transport Security support HSTS [SME: 12815]
+- add X-Frame-Options SAMEORIGIN Header to prevent clickjacking [SME: 12816]
+- add referrer-Policy same-origin [SME: 12817]
+- add OCSP Stapling support [SME: 12819]
+- add CSP Content-Security-Policy support [SME: 9567] 
+- add .well-known and .well-known/security.txt [SME: 12818]
+
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-7.sme
 - Update createlinks to create smeserver-package-update event[SME: 12579]
 

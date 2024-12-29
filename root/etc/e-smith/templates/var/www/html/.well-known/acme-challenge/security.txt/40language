@@ -1,0 +1,8 @@
+# Prefered Languages
+Preferred-Languages: { substr( ($sysconfig{Language}||"en"),0,2) }
+{
+# see https://securitytxt.org/ for more fields
+# Acknowledgments : https://
+# Policy : https://
+# Hiring : https://
+}

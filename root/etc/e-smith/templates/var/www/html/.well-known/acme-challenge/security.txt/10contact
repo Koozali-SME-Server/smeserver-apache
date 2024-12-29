@@ -1,0 +1,9 @@
+# Our security address
+Contact: { 
+# some examples
+# Contact: mailto:security@example.com
+# Contact: mailto:security%2Buri%2Bencoded@example.com
+# Contact: tel:+1-201-555-0123
+# Contact: https://example.com/security-contact.html
+${'httpd-e-smith'}{'SecurityContact'}||"mailto:admin@$DomainName"}
+

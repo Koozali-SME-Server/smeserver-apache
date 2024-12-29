@@ -1,0 +1,2 @@
+SSLUseStapling On
+SSLStaplingCache dbm:/run/httpd/ssl_stapling(32768)

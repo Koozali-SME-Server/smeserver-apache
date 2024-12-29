@@ -1,0 +1,15 @@
+# Expiration date of this policy
+Expires: {
+ use strict;
+ use warnings;
+ use esmith::ConfigDB;
+ use DateTime;
+ my $db = esmith::ConfigDB->open or die "Could not open config db";
+ # Obtain the TimeZone configuration database value
+ my $timezone = $db->get("TimeZone")->value||"US/eastern";
+ my $dt   = DateTime->now(time_zone    => $timezone);
+ $dt->set_year($dt->year()+1);
+ $dt->set_time_zone('UTC');
+ $OUT =  $dt."z" ;
+}
+
