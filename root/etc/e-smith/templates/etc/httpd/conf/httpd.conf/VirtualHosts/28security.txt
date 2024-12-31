@@ -7,6 +7,6 @@
     $OUT = '';
         if (($port eq $httpPort) && ($haveSSL eq 'yes') && ($plainTextAccess ne 'yes'))
         {
-            $OUT .= "    RewriteRule ^/.well-known/security.txt\$)    https://%{HTTP_HOST}/.well-known/security.txt [L,R]\n";
+            $OUT .= "    RewriteRule ^/.well-known/security.txt\$    https://%{HTTP_HOST}/.well-known/security.txt [L,R]\n";
         }
 }
