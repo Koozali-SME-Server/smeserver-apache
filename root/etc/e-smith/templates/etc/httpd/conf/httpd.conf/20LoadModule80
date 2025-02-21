@@ -1,4 +1,0 @@
-
-# Extra Modules
-LoadModule authnz_external_module modules/mod_authnz_external.so
-

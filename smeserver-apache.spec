@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - apache module
 %define name smeserver-apache
 Name: %{name}
 %define version 11.0.0
-%define release 13
+%define release 14
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -74,6 +74,10 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Thu Feb 20 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-14.sme
+- load mod dav and dav_fs by default [SME: 2269]
+- regroup multiple mod fragments in less fragments
+
 * Sat Jan 18 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-13.sme
 - use esmith::ssl to set ciphers and protocol [SME: 12821]
   improve cipher order to get strongers first

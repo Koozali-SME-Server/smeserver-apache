@@ -1,7 +1,0 @@
-{
-
-    $OUT .= load_modules(qw(
-               access_compat
-    ));
-}
-

@@ -4,10 +4,12 @@
 		proxy_http
 		alias
 		rewrite
+		access_compat
                 authn_core
                 authz_core
 		authz_host
 		authz_user
+		authnz_external
                 authn_file
                 authn_anon
                 auth_digest
@@ -15,9 +17,12 @@
                 authz_groupfile
 		authnz_ldap
 		ldap
+		dav
+		dav_fs
 		proxy_wstunnel
                 mpm_prefork
                 socache_dbm
+		systemd
                 unixd
 	    ));
 }
