@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - apache module
 %define name smeserver-apache
 Name: %{name}
 %define version 11.0.0
-%define release 14
+%define release 15
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -74,6 +74,9 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Mon Nov 10 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-15.sme
+- set modPerl from service to configuration [SME: 11367]
+
 * Thu Feb 20 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-14.sme
 - load mod dav and dav_fs by default [SME: 2269]
 - regroup multiple mod fragments in less fragments
