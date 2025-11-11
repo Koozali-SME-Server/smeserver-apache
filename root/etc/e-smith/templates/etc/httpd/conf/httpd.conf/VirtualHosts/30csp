@@ -1,11 +1,9 @@
 {
     use esmith::AccountsDB;
     my $accounts = esmith::AccountsDB->open_ro;
-    my $CSP = $accounts->get_prop($virtualHostContent, "CSP") || "default-src 'self' https://www.$virtualHost https://$virtualHost;  style-src 'self' https://*.$virtualHost; script-src 'self' https://*.$virtualHost; worker-src 'self' https://*.$virtualHost; frame-ancestors 'self' https://*.$virtualHost; base-uri 'self' https://*.$virtualHost; form-action 'self' https://*.$virtualHost ";
-    return  "    # CSP disabled for this host\n" if ($CSP eq "disabled");
-    if ($CSP ne '')
-    {
-    $OUT .= "    # Content-Security-Policy; only if not set by content\n";
-    $OUT .= "    Header setifempty Content-Security-Policy \"$CSP\"\n";
-    }
+    my $CSP = $accounts->get_prop($virtualHostContent, "CSP") || "disabled";
+    return  "    # CSP disabled for ibay $virtualHostContent\n" if ($CSP eq "disabled" || $CSP eq '');
+    $OUT .= "    # Content-Security-Policy forced by CSP property for ibay $virtualHostContent\n";
+    $OUT .= "    # httpd can not detect content from backend (eg php-fpm) and will overwrite it, use at your own risks\n";
+    $OUT .= "    RequestHeader setifempty Content-Security-Policy \"$CSP\"\n";
 }
