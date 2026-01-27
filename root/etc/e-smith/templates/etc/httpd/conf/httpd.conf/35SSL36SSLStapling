@@ -1,2 +1,6 @@
-SSLUseStapling On
-SSLStaplingCache dbm:/run/httpd/ssl_stapling
+{
+  return "# Stapling disabled for Let's encrypt"  if ($letsencrypt{status} eq "enabled");
+  return "# Stapling disabled" if (($modSSL{UseStapling} || "disabled") eq "disabled");
+  $OUT= "SSLUseStapling On
+SSLStaplingCache dbm:/run/httpd/ssl_stapling";
+}
