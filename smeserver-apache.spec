@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - apache module
 %define name smeserver-apache
 Name: %{name}
 %define version 11.0.0
-%define release 17
+%define release 18
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -74,6 +74,9 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Mon Feb 09 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-18.sme
+- add authTKT support instead of basic auth [SME: 13425]
+
 * Mon Jan 26 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-17.sme
 - disable SSLUseStapling for LE certs [SME: 13235]
 
